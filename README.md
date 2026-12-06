@@ -24,7 +24,7 @@ pip install Flask-Security
 
 ## الكلمات اللي بتضيفها
 
-**492 عنصراً عربياً** (الدوال: 490، الثوابت: 2).
+**487 عنصراً عربياً** (الدوال: 485، الثوابت: 2).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -388,11 +388,6 @@ pip install Flask-Security
 | `فلاسك_سيكوريتي_موديلس_فسقلا_ف_3_فس_وسير_ميكسين` | `flask_security.models.fsqla_v3.FsUserMixin` | دالة |
 | `فلاسك_سيكوريتي_موديلس_فسقلا_ف_3_فس_ويب_اوثن_ميكسين` | `flask_security.models.fsqla_v3.FsWebAuthnMixin` | دالة |
 | `فلاسك_سيكوريتي_موديلس_فسقلا_ف_3_فس_ويب_اوثن_ميكسين_وسير_يد` | `flask_security.models.fsqla_v3.FsWebAuthnMixin.user_id` | دالة |
-| `فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_رول_ميكسين` | `flask_security.models.fsqla_v4.FsRoleMixin` | دالة |
-| `فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ريفريش_تراكير_ميكسين` | `flask_security.models.fsqla_v4.FsRefreshTrackerMixin` | دالة |
-| `فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ريفريش_تراكير_ميكسين_وسير_يد` | `flask_security.models.fsqla_v4.FsRefreshTrackerMixin.user_id` | دالة |
-| `فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_وسير_ميكسين` | `flask_security.models.fsqla_v4.FsUserMixin` | دالة |
-| `فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ويب_اوثن_ميكسين` | `flask_security.models.fsqla_v4.FsWebAuthnMixin` | دالة |
 | `فلاسك_سيكوريتي_موديلس_فسقلا_فس_رول_ميكسين` | `flask_security.models.fsqla.FsRoleMixin` | دالة |
 | `فلاسك_سيكوريتي_موديلس_فسقلا_فس_موديلس` | `flask_security.models.fsqla.FsModels` | دالة |
 | `فلاسك_سيكوريتي_موديلس_فسقلا_فس_موديلس_ضبط_دب_معلومات` | `flask_security.models.fsqla.FsModels.set_db_info` | دالة |
