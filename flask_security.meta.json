@@ -1,0 +1,66 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_رول_ميكسين",
+   "path": "flask_security.models.fsqla_v4.FsRoleMixin"
+  },
+  {
+   "name": "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ريفريش_تراكير_ميكسين",
+   "path": "flask_security.models.fsqla_v4.FsRefreshTrackerMixin"
+  },
+  {
+   "name": "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ريفريش_تراكير_ميكسين_وسير_يد",
+   "path": "flask_security.models.fsqla_v4.FsRefreshTrackerMixin.user_id"
+  },
+  {
+   "name": "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_وسير_ميكسين",
+   "path": "flask_security.models.fsqla_v4.FsUserMixin"
+  },
+  {
+   "name": "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ويب_اوثن_ميكسين",
+   "path": "flask_security.models.fsqla_v4.FsWebAuthnMixin"
+  }
+ ],
+ "words_after": 487,
+ "funcs": 485,
+ "consts": 2,
+ "import_modules": [
+  "flask_security",
+  "flask_security.babel",
+  "flask_security.change_email",
+  "flask_security.change_username",
+  "flask_security.changeable",
+  "flask_security.cli",
+  "flask_security.confirmable",
+  "flask_security.core",
+  "flask_security.datastore",
+  "flask_security.decorators",
+  "flask_security.forms",
+  "flask_security.json",
+  "flask_security.mail_util",
+  "flask_security.models.fsqla",
+  "flask_security.models.fsqla_v2",
+  "flask_security.models.fsqla_v3",
+  "flask_security.models.sqla",
+  "flask_security.models.sqla_v2",
+  "flask_security.oauth_glue",
+  "flask_security.oauth_provider",
+  "flask_security.password_util",
+  "flask_security.passwordless",
+  "flask_security.phone_util",
+  "flask_security.quart_compat",
+  "flask_security.recoverable",
+  "flask_security.recovery_codes",
+  "flask_security.registerable",
+  "flask_security.tf_plugin",
+  "flask_security.tokens",
+  "flask_security.totp",
+  "flask_security.twofactor",
+  "flask_security.unified_signin",
+  "flask_security.username_util",
+  "flask_security.utils",
+  "flask_security.views",
+  "flask_security.webauthn",
+  "flask_security.webauthn_util"
+ ]
+}
