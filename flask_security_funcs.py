@@ -369,11 +369,6 @@ FLASK_SECURITY_FUNCS = {
     "فلاسك_سيكوريتي_موديلس_فسقلا_ف_3_فس_وسير_ميكسين": "flask_security.models.fsqla_v3.FsUserMixin",
     "فلاسك_سيكوريتي_موديلس_فسقلا_ف_3_فس_ويب_اوثن_ميكسين": "flask_security.models.fsqla_v3.FsWebAuthnMixin",
     "فلاسك_سيكوريتي_موديلس_فسقلا_ف_3_فس_ويب_اوثن_ميكسين_وسير_يد": "flask_security.models.fsqla_v3.FsWebAuthnMixin.user_id",
-    "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_رول_ميكسين": "flask_security.models.fsqla_v4.FsRoleMixin",
-    "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ريفريش_تراكير_ميكسين": "flask_security.models.fsqla_v4.FsRefreshTrackerMixin",
-    "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ريفريش_تراكير_ميكسين_وسير_يد": "flask_security.models.fsqla_v4.FsRefreshTrackerMixin.user_id",
-    "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_وسير_ميكسين": "flask_security.models.fsqla_v4.FsUserMixin",
-    "فلاسك_سيكوريتي_موديلس_فسقلا_ف_4_فس_ويب_اوثن_ميكسين": "flask_security.models.fsqla_v4.FsWebAuthnMixin",
     "فلاسك_سيكوريتي_موديلس_فسقلا_فس_رول_ميكسين": "flask_security.models.fsqla.FsRoleMixin",
     "فلاسك_سيكوريتي_موديلس_فسقلا_فس_موديلس": "flask_security.models.fsqla.FsModels",
     "فلاسك_سيكوريتي_موديلس_فسقلا_فس_موديلس_ضبط_دب_معلومات": "flask_security.models.fsqla.FsModels.set_db_info",
@@ -506,7 +501,7 @@ FLASK_SECURITY_CONSTS = {
     "فلاسك_سيكوريتي_وتيلس_ريميمبير_كوكي_NAME": "flask_security.utils.REMEMBER_COOKIE_NAME",
 }
 
-IMPORT_MODULES = ['flask_security', 'flask_security.babel', 'flask_security.change_email', 'flask_security.change_username', 'flask_security.changeable', 'flask_security.cli', 'flask_security.confirmable', 'flask_security.core', 'flask_security.datastore', 'flask_security.decorators', 'flask_security.forms', 'flask_security.json', 'flask_security.mail_util', 'flask_security.models.fsqla', 'flask_security.models.fsqla_v2', 'flask_security.models.fsqla_v3', 'flask_security.models.fsqla_v4', 'flask_security.models.sqla', 'flask_security.models.sqla_v2', 'flask_security.oauth_glue', 'flask_security.oauth_provider', 'flask_security.password_util', 'flask_security.passwordless', 'flask_security.phone_util', 'flask_security.quart_compat', 'flask_security.recoverable', 'flask_security.recovery_codes', 'flask_security.registerable', 'flask_security.tf_plugin', 'flask_security.tokens', 'flask_security.totp', 'flask_security.twofactor', 'flask_security.unified_signin', 'flask_security.username_util', 'flask_security.utils', 'flask_security.views', 'flask_security.webauthn', 'flask_security.webauthn_util']
+IMPORT_MODULES = ["flask_security", "flask_security.babel", "flask_security.change_email", "flask_security.change_username", "flask_security.changeable", "flask_security.cli", "flask_security.confirmable", "flask_security.core", "flask_security.datastore", "flask_security.decorators", "flask_security.forms", "flask_security.json", "flask_security.mail_util", "flask_security.models.fsqla", "flask_security.models.fsqla_v2", "flask_security.models.fsqla_v3", "flask_security.models.sqla", "flask_security.models.sqla_v2", "flask_security.oauth_glue", "flask_security.oauth_provider", "flask_security.password_util", "flask_security.passwordless", "flask_security.phone_util", "flask_security.quart_compat", "flask_security.recoverable", "flask_security.recovery_codes", "flask_security.registerable", "flask_security.tf_plugin", "flask_security.tokens", "flask_security.totp", "flask_security.twofactor", "flask_security.unified_signin", "flask_security.username_util", "flask_security.utils", "flask_security.views", "flask_security.webauthn", "flask_security.webauthn_util"]
 IMPORT_CHECK = r"(?<![\w.])(?:flask_security)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
