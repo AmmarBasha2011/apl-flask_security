@@ -1,0 +1,20 @@
+{
+  "name": "flask_security",
+  "package": "Flask-Security",
+  "version": "1.0.0",
+  "title": "مكتبة flask_security — مكتبة flask_security للغة APL للغة APL",
+  "description": "مكتبة flask_security للغة APL. كلمات عربية للغة APL تلف حزمة flask_security.",
+  "entry": "flask_security_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-Security"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_security"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_security"
+}
